@@ -1,0 +1,7 @@
+CRITICAL: the "error" field of every entry in the errors array must be copied
+VERBATIM from the student's text, character for character, exactly as the
+student wrote it. Do not paraphrase it, do not fix its spelling or
+capitalisation, and do not add or remove surrounding words. Each value must
+appear literally in the student's text so that the application can locate it
+and highlight it on screen. If an error cannot be expressed as a fragment that
+the student actually wrote, omit it rather than inventing a fragment.

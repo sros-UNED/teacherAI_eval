@@ -1,0 +1,41 @@
+n;contrato;veredicto;clase_linguistica;palabras_declaradas;el alumno escribio;el sistema propone
+1;original;A;ortografia;1;Cranberies;Cranberries
+2;nuevo;C;funcional;0;(nada: falta una palabra);and
+3;nuevo;C;funcional;1;to;(borrar)
+4;original;A;ortografia;1;cause;because
+5;original;C;funcional;1;in;on
+6;nuevo;A;funcional;1;to;(borrar)
+7;original;B;funcional;1;in;on
+8;original;A;funcional;3;listen the music;listen to the music
+9;nuevo;C;funcional;1;of;for
+10;original;A;funcional;5;The technology is growing and growing;Technology is growing and growing
+11;original;B;morfologia;4;it would be horrible;it is horrible
+12;original;B;morfologia;2;would prefer;preferred
+13;original;B;ortografia;1;realised;realized
+14;original;A;ortografia;1;Los Svaves;Los Suaves
+15;nuevo;A;contenido;1;changed;replaced
+16;original;A;funcional;4;that I have holidays;when I have holidays
+17;original;B;funcional;1;otherwise;or
+18;nuevo;C;contenido;1;fun;funny
+19;nuevo;A;ortografia;1;that;than
+20;nuevo;B;funcional;1;in;with
+21;original;A;morfologia;1;know;known
+22;original;B;ortografia;1;realised;realized
+23;nuevo;B;funcional;1;And;(borrar)
+24;original;B;ortografia;1;realised;realized
+25;original;B;funcional;3;at the hotel;to the hotel
+26;nuevo;B;funcional;1;all;(borrar)
+27;nuevo;B;morfologia;1;MENTION;MENTIONED
+28;nuevo;B;funcional;1;on;in
+29;original;A;morfologia;2;odds faces;odd faces
+30;nuevo;C;funcional;1;which;that
+31;nuevo;C;funcional;1;have;had
+32;original;B;morfologia;2;like living;like to live
+33;nuevo;A;ortografia;1;bout;about
+34;nuevo;C;funcional;1;to;at
+35;nuevo;A;ortografia;1;ten;tent
+36;nuevo;B;contenido;1;too;very
+37;original;A;funcional;5;this all thanks to Pat;this is all thanks to Pat
+38;nuevo;A;funcional;1;me;I
+39;original;A;ortografia;4;YOUR ORGANISATION WAS A GREAT DISASTER.;Your organization was a great disaster.
+40;nuevo;A;funcional;1;had;would have

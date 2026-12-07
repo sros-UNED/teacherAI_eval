@@ -1,0 +1,13 @@
+ONE ROW PER ERROR. Each entry in the errors array must describe exactly ONE
+mistake. When a single sentence contains several mistakes, do not rewrite the
+sentence as one entry: produce a separate entry for each mistake, even if they
+are only a few words apart.
+
+For each entry, the "error" field must contain the shortest fragment of the
+student's text that is actually wrong — usually one or two words — and the
+"correction" field must contain only the replacement for that fragment, not a
+rewritten sentence. Never make the correction identical to the error; if there
+is nothing to change, it is not an error.
+
+For example, in a sentence with a wrong verb form and an unnecessary word, two
+separate entries are required, each quoting only its own few words.

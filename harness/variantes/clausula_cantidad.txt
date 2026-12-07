@@ -1,0 +1,13 @@
+HOW MANY ERRORS TO EXPECT. The example below shows a two-sentence input with
+two errors. Real exam answers are much longer and contain many more. A typical
+B2 exam answer of 150-200 words written by a learner contains around 17 errors
+of the three types above, and it is common for one to contain as few as 8 or as
+many as 31.
+
+Do not stop after the first few. Work through the whole text to the end, and
+report every error you find. Finding only two or three errors in a complete exam
+answer almost always means errors have been missed, not that the text is nearly
+correct.
+
+This is guidance about how carefully to read, not a quota: do not invent errors
+to reach a number, and do not mark correct text as an error.

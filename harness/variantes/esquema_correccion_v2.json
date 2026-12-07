@@ -1,0 +1,76 @@
+{
+  "name": "correccion_teacherai",
+  "strict": true,
+  "schema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["corrected_text", "first_evaluation", "answer", "evaluation",
+                 "level", "level_explanation", "errors_count", "errors"],
+    "properties": {
+      "corrected_text": {
+        "type": "string",
+        "description": "The student's text with all errors corrected."
+      },
+      "first_evaluation": {
+        "type": "string",
+        "description": "Description of the errors found in the redaction."
+      },
+      "answer": {
+        "type": "string",
+        "description": "A description or evaluation of the exercise."
+      },
+      "evaluation": {
+        "type": "string",
+        "description": "Report of the errors found, concise but sufficient for a later re-evaluation."
+      },
+      "level": {
+        "type": "string",
+        "enum": ["A1", "A2", "B1", "B2", "C1", "C2"],
+        "description": "CEFR level of the text."
+      },
+      "level_explanation": {
+        "type": "string",
+        "description": "Brief explanation of the assigned CEFR level."
+      },
+      "errors_count": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["grammatical", "orthographic", "connectors"],
+        "properties": {
+          "grammatical": { "type": "integer" },
+          "orthographic": { "type": "integer" },
+          "connectors": { "type": "integer" }
+        },
+        "description": "Number of errors of each type. Must match the errors array."
+      },
+      "errors": {
+        "type": "array",
+        "description": "One entry per error found.",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["error", "type", "correction", "description"],
+          "properties": {
+            "error": {
+              "type": "string",
+              "description": "The incorrect fragment, copied VERBATIM from the student's text, character for character. Do not paraphrase it, do not normalise spelling or capitalisation, do not add or remove surrounding words. It must appear literally in the student's text so that it can be located and highlighted."
+            },
+            "type": {
+              "type": "string",
+              "enum": ["grammatical", "orthographic", "connectors"],
+              "description": "grammatical, orthographic, or connectors (errors using connectors and conjunctions)."
+            },
+            "correction": {
+              "type": "string",
+              "description": "The corrected fragment that should replace the verbatim error."
+            },
+            "description": {
+              "type": "string",
+              "description": "Brief explanation of why the correction is necessary."
+            }
+          }
+        }
+      }
+    }
+  }
+}

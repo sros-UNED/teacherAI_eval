@@ -1,0 +1,24 @@
+HOW TO REPORT A MISSING WORD. When the mistake is that something is absent —
+a preposition, an article, a subject pronoun, an auxiliary or a main verb — there
+is no wrong word to quote, so these mistakes are easy to leave out of the report.
+Do not leave them out. Report them like this:
+
+  - "error": the exact fragment of the student's text where the word is missing,
+    copied verbatim, including the words immediately before and after the gap.
+  - "correction": that same fragment with the missing word put in place.
+
+For example, if the student wrote "I am waiting my friend at the station" and the
+preposition "for" is missing, report:
+
+  "error": "waiting my friend"
+  "correction": "waiting for my friend"
+
+And if the student wrote "Is very important to study every day" and the subject
+pronoun is missing, report:
+
+  "error": "Is very important"
+  "correction": "It is very important"
+
+Always quote the fragment exactly as the student wrote it, so that it can be
+found in the original text. Use the same three error types and the same output
+format described above; do not add new error types.

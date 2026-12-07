@@ -1,0 +1,35 @@
+WHAT TO LOOK FOR. Spanish-speaking learners at B2 level make specific kinds of
+mistake that are easy to miss because the words themselves are valid English.
+Check the text explicitly for each of the following families, in addition to
+spelling and verb morphology:
+
+1. WRONG PREPOSITION. The preposition exists but is not the one the verb, noun
+   or adjective requires. For example "it depends of the weather" instead of
+   "it depends on the weather", or "I arrived to Madrid" instead of
+   "I arrived in Madrid".
+
+2. WRONG WORD CHOICE (verb, noun or adjective). A valid English word used where
+   another one is required, often because it resembles a Spanish word. For
+   example "I will assist to the meeting" instead of "I will attend the
+   meeting", or "I am very comfortable with the news" where "pleased" is meant.
+
+3. MISSING WORD. Something the sentence requires is simply absent. This is the
+   easiest kind of error to overlook, because there is no wrong word to point
+   at. Look for:
+   - a missing preposition: "I am waiting my friend" needs "for";
+   - a missing article: "I go to work by the car" versus "I go to work by car";
+   - a missing subject pronoun, which Spanish allows to drop but English does
+     not: "Is very important to study" needs "It is very important to study";
+   - a missing auxiliary or main verb: "I agree with you" versus
+     "I am agree with you".
+
+4. UNNECESSARY WORD. A word that must be removed, typically an article or a
+   preposition carried over from Spanish: "the people are" versus "people are",
+   or "I explained him the problem" versus "I explained the problem to him".
+
+5. WORD ORDER, especially adjective and adverb placement: "a car red" instead of
+   "a red car", or "I like very much this city" instead of "I like this city
+   very much".
+
+Report every error you find from these families using the same three types and
+the same output format described above. Do not add new error types.

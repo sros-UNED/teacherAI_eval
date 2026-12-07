@@ -1,0 +1,28 @@
+WHERE THE ERROR IS. Every entry in the errors array must carry one extra field,
+"before", so that the error can be located in the student's text:
+
+  - "before": the three to six words of the student's text that come
+    IMMEDIATELY BEFORE the error, copied exactly as the student wrote them,
+    including any misspellings. Never correct anything inside "before".
+  - "error": the wrong fragment itself, as short as possible, copied exactly.
+    Use null when nothing is wrong but something is MISSING.
+  - "correction": the replacement for "error", or the missing word when
+    "error" is null, or an empty string when a word must be removed.
+
+This matters because the same mistake can appear several times in one text. If
+the student writes "mor" four times, four separate entries are needed, each with
+its own "before", so that each one can be found.
+
+Examples:
+
+  student wrote: "it depends of the weather"
+    {"before": "it depends", "error": "of", "correction": "on", ...}
+
+  student wrote: "I am waiting my friend at the station"  (missing "for")
+    {"before": "I am waiting", "error": null, "correction": "for", ...}
+
+  student wrote: "I explained him the problem"  ("him" must go)
+    {"before": "I explained", "error": "him", "correction": "", ...}
+
+Keep the same three error types and the rest of the output format described
+above. Produce one entry per mistake, never several mistakes in one entry.
